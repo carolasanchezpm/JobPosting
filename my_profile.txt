@@ -1,0 +1,42 @@
+Business and Data Analyst 
+Stakeholders Communication | Data Visualization | Business Process Improvement
+Industrial Engineer skilled in solving challenges and bridging the gap between people and technology. Proficient in diagnosing business problems through stakeholder communication and data analysis. Proven ability to design and implement effective business processes and enhance user experience. Curious, analytical and sociable professional with a passion for traveling and building global connections.
+
+KEY SKILLS
+Data Analytics	 Process Design 	Problem Solving	Collaboration and Productivity
+ Tableau, Power BI	Requirements Gathering	Stakeholder engagement	Agile, SCRUM, Jira
+SQL, Python, Excel	User Stories, BPMN 	Root Cause Analysis	Microsoft 365, SharePoint
+
+PROFESSIONAL EXPERIENCE 
+Global Travel, Entrepreneurship & Self-Development                                                                               2024 – 2025
+•	Travelled through 17 countries across 3 continents, expanding my network and mindset.
+•	Developed Artificial Intelligence, data analytics, and product management skills through self-study, certifications, and building a portfolio of prototypes and projects.
+•	Resided in Luxembourg, immersing in the startup ecosystem and actively learning French.
+
+Project Management Consultant –Digital Health- Ministry of Health, Chile                                      2021 – 2024
+•	Led the design and implementation of a digital process optimizing patient transfer workflows across 70 facilities, achieving 99.5% data traceability for 1.5M+ users and reducing waiting times by 20%.
+•	Connected technical and operational teams to drive process improvements and develop data-driven solutions.
+•	Conducted root cause analysis, stakeholder interviews and surveys to map processes and identify needs.
+•	Translated requirements into clear documentation to drive digital transformation initiatives. Co-authored interoperability protocols and data standards, integrating 10 distinct systems.
+•	Extracted and analysed data using MySQL and developed dashboards in Tableau and Power BI to provide actionable insights for leadership decision-making.
+
+Product Analyst – Chilean National Research and Development Agency                                           2020 – 2021
+•	Bridged medical teams and SCRUM developers to build a cloud platform for COVID-19 patient communication, translating process needs into clear technical specifications.
+•	Developed Tableau visualizations using data from COVID-19 registry platform to enable directors to strategically monitor the national COVID-19 response covering 10% of Chile population.
+
+Business Analyst Intern – Accenture, Santiago Chile                                                                                   2020 – 2020
+•	Analysed and reported digital marketing campaign performance and KPIs for a major B2B telecom client using Google Ads, Meta, and Data Studio dashboards.
+•	Delivered actionable insights to optimize targeting, budget allocation, and sales conversion, reducing cost per lead by 33%.
+
+EDUCATIONAL BACKGROUND 
+Industrial Engineer Degree – University of Chile 	2014 – 2021
+•	Equivalent to master’s degree, graduated with highest honours, 12 semesters program.
+•	Semester at Faculty of Engineering, University of Porto (FEUP), Portugal.
+
+LANGUAGES	
+English: C1 | Spanish: C2 | French: A2 | Portuguese: A2
+
+CERTIFICATIONS	
+•	Product Discovery and Roadmap| Product School |2025 
+•	Artificial Intelligence| Product School |2024 
+•	SCRUM Master| Platzi |2024  

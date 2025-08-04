@@ -1,0 +1,2 @@
+.env
+_pycache__/ # Esto siempre es buena idea ignorarlo
